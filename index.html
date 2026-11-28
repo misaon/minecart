@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Minecart" />
+    <meta name="theme-color" content="#58c4f5" />
+    <meta
+      name="description"
+      content="Důlní vozík, setrvačnost a jedna brzda. Jak daleko dojedeš?"
+    />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon-180x180.png" />
+    <title>Minecart</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        overscroll-behavior: none;
+      }
+      #safe-area-probe {
+        position: fixed;
+        inset: 0;
+        padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
+          env(safe-area-inset-left);
+        visibility: hidden;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body style="background: #58c4f5">
+    <div id="safe-area-probe"></div>
+    <script src="./box2d.wasm.js"></script>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
